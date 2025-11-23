@@ -207,7 +207,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onSearch }) => {
               { 
                 icon: <BrainCircuit className="w-8 h-8" />, 
                 title: "AI Persona Generation", 
-                desc: "Powered by Gemini 2.5, we generate a narrative developer personality based on commit history and code style." 
+                desc: "Powered by Gemini, we generate a narrative developer personality based on commit history and code style." 
               },
               { 
                 icon: <Code2 className="w-8 h-8" />, 
@@ -245,7 +245,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onSearch }) => {
                 {[
                   { step: "01", title: "Data Ingestion", text: "We fetch public profile data, repositories, and commit history via the GitHub API." },
                   { step: "02", title: "Pattern Recognition", text: "Our engine aggregates statistics to find work habits, peak activity times, and language mastery." },
-                  { step: "03", title: "Gemini Synthesis", text: "The structured data is fed into Google's Gemini 2.5 model to create a human-readable professional summary." }
+                  { step: "03", title: "Gemini Synthesis", text: "The structured data is fed into Google's Gemini model to create a human-readable professional summary." }
                 ].map((item, i) => (
                   <div key={i} className="flex gap-6 border-b border-white/10 pb-8 last:border-0">
                     <span className="text-3xl font-mono text-white/20 font-bold">{item.step}</span>
